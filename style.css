@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: white;
+}
+
+form {
+    width: 100%;
+    max-width: 650px;
+    background: rgba(17, 24, 39, 0.96);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    position: absolute;
+    top: 40px;
+    text-align: center;
+    width: 100%;
+    font-size: 42px;
+    color: #38bdf8;
+}
+
+body > p {
+    position: absolute;
+    top: 100px;
+    width: 100%;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #f8fafc;
+    border-left: 5px solid #38bdf8;
+    padding-left: 10px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #cbd5e1;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background-color: #1f2937;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border: 2px solid #38bdf8;
+    background-color: #273549;
+}
+
+
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+
+
+button {
+    margin-top: 20px;
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover botão */
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.35);
+}
+
+@media (max-width: 768px) {
+    body {
+       padding-top: 140px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    p {
+        font-size: 14px;
+        padding: 0 20px;
+    }
+    form {
+        padding: 28px;
+    }
+}
+
+#dadosSalvos {
+    margin-top: 25px;
+}
+
+.cardUsuario {
+    background-color: #1f2937;
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+    border-left: 5px solid #38bdf8;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.cardUsuario p {
+    position: static;
+    margin-top: 10px;
+    text-align: left;
+    color: #e2e8f0;
+}
